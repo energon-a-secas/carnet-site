@@ -67,7 +67,7 @@
         <img src="https://cdn.neorgon.org/v1.0.0/energon-classic-logo.png" class="header-logo-img" alt="">
         <div class="header-title-wrap">
         <h1>Carnet</h1>
-        <div class="header-subtitle" data-fr="C'est noté.">Tasks that follow you anywhere</div>
+        <div class="header-subtitle" data-fr="C'est noté.">A to-do list that syncs when you sign in</div>
       
         </div>
       </a>
@@ -138,13 +138,14 @@
             required>
           <button type="submit" class="btn btn--primary" id="addBtn">Add</button>
         </form>
+        <p class="section__lead" id="whereNote" hidden></p>
       </section>
 
       <section class="section" aria-labelledby="list-title">
         <div class="section__header">
           <div class="section__titles">
             <h2 class="section__title" id="list-title">Your list</h2>
-            <p class="section__lead" id="listSummary">No tasks yet</p>
+            <p class="section__lead" id="listSummary">Opening your list…</p>
           </div>
           <div class="toolbar" role="group" aria-label="Filter tasks">
             <button type="button" class="filter-btn is-active" data-filter="all">All</button>

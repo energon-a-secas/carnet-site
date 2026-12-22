@@ -32,6 +32,13 @@ function renderList() {
 
   list.innerHTML = tasks.map(taskRow).join('');
 
+  // Where a task goes, said beside the field that takes it.
+  const where = $('whereNote');
+  where.hidden = false;
+  where.textContent = state.syncState === 'local'
+    ? 'Saved in this browser only. Sign in with Puter to see the same list on other devices.'
+    : 'Saved in your Puter account, on every device where you sign in.';
+
   const empty = $('emptyState');
   empty.textContent = EMPTY_COPY[state.filter] ?? EMPTY_COPY.all;
   empty.hidden = tasks.length > 0;
